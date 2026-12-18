@@ -1,9 +1,9 @@
 # Ergo2fos downloads
 
-Free demo installers for [Ergo2fos](https://ergo2fos.pages.dev), a DMX lighting console for macOS.
-Get them from the [Releases](../../releases) page, or from the download section of the website.
+Installers for [Ergo2fos](https://ergo2fos.com), a DMX lighting desk for macOS.
+Get them from the [Releases](../../releases/latest) page, or from [ergo2fos.com](https://ergo2fos.com/#download).
 
-- `Ergo2fos-Demo-<version>-intel.dmg`: macOS 11 Big Sur and newer, Intel and Apple Silicon
-- `Ergo2fos-Demo-<version>-catalina.dmg`: macOS 10.15 Catalina
+- `Ergo2fos-<version>-intel.dmg`: macOS 11 Big Sur and newer, Intel and Apple silicon
+- `Ergo2fos-<version>-catalina.dmg`: macOS 10.15 Catalina
 
-The demo is the full desk with the demo rig loaded. DMX output is in the paid version.
+The free plan sends the first 128 DMX channels to your lights. [Plans](https://ergo2fos.com/#pricing) send more; the app is the same for everyone.
